@@ -1,0 +1,161 @@
+2025-08-07 11:13:53,973 [trainer.py] => config: exps/Moal_cifar224.json
+2025-08-07 11:13:53,973 [trainer.py] => prefix: reproduce
+2025-08-07 11:13:53,973 [trainer.py] => dataset: cifar224
+2025-08-07 11:13:53,973 [trainer.py] => memory_size: 0
+2025-08-07 11:13:53,973 [trainer.py] => memory_per_class: 0
+2025-08-07 11:13:53,973 [trainer.py] => fixed_memory: False
+2025-08-07 11:13:53,973 [trainer.py] => shuffle: True
+2025-08-07 11:13:53,973 [trainer.py] => init_cls: 10
+2025-08-07 11:13:53,973 [trainer.py] => increment: 10
+2025-08-07 11:13:53,973 [trainer.py] => model_name: adapt_ac_com_sdc_ema_auto
+2025-08-07 11:13:53,973 [trainer.py] => backbone_type: pretrained_vit_b16_224_adapter
+2025-08-07 11:13:53,973 [trainer.py] => device: ['0']
+2025-08-07 11:13:53,973 [trainer.py] => seed: 1993
+2025-08-07 11:13:53,973 [trainer.py] => Hidden: 5000
+2025-08-07 11:13:53,973 [trainer.py] => rg: 0.1
+2025-08-07 11:13:53,973 [trainer.py] => lambda_fkd: 1
+2025-08-07 11:13:53,973 [trainer.py] => cali_weight: 1.0
+2025-08-07 11:13:53,973 [trainer.py] => alpha: 0.999
+2025-08-07 11:13:53,973 [trainer.py] => tuned_epoch: 80
+2025-08-07 11:13:53,973 [trainer.py] => progreesive_epoch: 80
+2025-08-07 11:13:53,973 [trainer.py] => init_lr: 0.01
+2025-08-07 11:13:53,973 [trainer.py] => progressive_lr: 0.01
+2025-08-07 11:13:53,973 [trainer.py] => batch_size: 48
+2025-08-07 11:13:53,973 [trainer.py] => weight_decay: 0.0005
+2025-08-07 11:13:53,973 [trainer.py] => min_lr: 0
+2025-08-07 11:13:53,973 [trainer.py] => ffn_num: 64
+2025-08-07 11:13:53,973 [trainer.py] => optimizer: sgd
+2025-08-07 11:13:53,973 [trainer.py] => vpt_type: shallow
+2025-08-07 11:13:53,974 [trainer.py] => prompt_token_num: 5
+2025-08-07 11:13:55,487 [data_manager.py] => [68, 56, 78, 8, 23, 84, 90, 65, 74, 76, 40, 89, 3, 92, 55, 9, 26, 80, 43, 38, 58, 70, 77, 1, 85, 19, 17, 50, 28, 53, 13, 81, 45, 82, 6, 59, 83, 16, 15, 44, 91, 41, 72, 60, 79, 52, 20, 10, 31, 54, 37, 95, 14, 71, 96, 98, 97, 2, 64, 66, 42, 22, 35, 86, 24, 34, 87, 21, 99, 0, 88, 27, 18, 94, 11, 12, 47, 25, 30, 46, 62, 69, 36, 61, 7, 63, 75, 5, 32, 4, 51, 48, 73, 93, 39, 67, 29, 49, 57, 33]
+2025-08-07 11:13:57,860 [trainer.py] => All params: 86988288
+2025-08-07 11:13:57,861 [trainer.py] => Trainable params: 0
+2025-08-07 11:13:57,862 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 0-10
+2025-08-07 11:26:16,892 [adapt_ac_com_sdc_EMA_auto.py] => Task 0, Epoch 80/80 => Loss 0.048, Train_accy 75.68, Test_accy 0.00
+2025-08-07 11:26:49,524 [adapt_ac_com_sdc_EMA_auto.py] => gamma 1000.0
+2025-08-07 11:26:52,452 [trainer.py] => No NME accuracy.
+2025-08-07 11:26:52,453 [trainer.py] => CNN: {'total': 97.6, '00-09': 97.6, 'old': 0, 'new': 97.6}
+2025-08-07 11:26:52,453 [trainer.py] => CNN top1 curve: [97.6]
+2025-08-07 11:26:52,453 [trainer.py] => CNN top5 curve: [99.9]
+
+2025-08-07 11:26:52,453 [trainer.py] => Average Accuracy (CNN): 97.6 
+
+2025-08-07 11:26:52,454 [trainer.py] => All params: 90885969
+2025-08-07 11:26:52,455 [trainer.py] => Trainable params: 0
+2025-08-07 11:26:52,455 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 10-20
+2025-08-07 11:41:45,266 [adapt_ac_com_sdc_EMA_auto.py] => Task 1, Epoch 80/80 => Loss 0.046, Train_accy 49.46, Test_accy 0.00
+2025-08-07 11:42:22,403 [adapt_ac_com_sdc_EMA_auto.py] => 开始 修正 prototype
+2025-08-07 11:45:20,363 [adapt_ac_com_sdc_EMA_auto.py] => best_loss: 0.031031459033489226
+2025-08-07 12:01:53,819 [trainer.py] => No NME accuracy.
+2025-08-07 12:01:53,820 [trainer.py] => CNN: {'total': 94.25, '00-09': 95.0, '10-19': 93.5, 'old': 95.0, 'new': 93.5}
+2025-08-07 12:01:53,820 [trainer.py] => CNN top1 curve: [97.6, 94.25]
+2025-08-07 12:01:53,820 [trainer.py] => CNN top5 curve: [99.9, 99.05]
+
+2025-08-07 12:01:53,820 [trainer.py] => Average Accuracy (CNN): 95.925 
+
+2025-08-07 12:01:53,821 [trainer.py] => All params: 90943649
+2025-08-07 12:01:53,822 [trainer.py] => Trainable params: 0
+2025-08-07 12:01:53,822 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 20-30
+2025-08-07 12:18:51,070 [adapt_ac_com_sdc_EMA_auto.py] => Task 2, Epoch 80/80 => Loss 0.041, Train_accy 60.72, Test_accy 0.00
+2025-08-07 12:19:27,464 [adapt_ac_com_sdc_EMA_auto.py] => 开始 修正 prototype
+2025-08-07 12:22:28,818 [adapt_ac_com_sdc_EMA_auto.py] => best_loss: 0.031315326303243636
+2025-08-07 12:37:41,247 [trainer.py] => No NME accuracy.
+2025-08-07 12:37:41,248 [trainer.py] => CNN: {'total': 92.83, '00-09': 92.2, '10-19': 90.5, '20-29': 95.8, 'old': 91.35, 'new': 95.8}
+2025-08-07 12:37:41,248 [trainer.py] => CNN top1 curve: [97.6, 94.25, 92.83]
+2025-08-07 12:37:41,248 [trainer.py] => CNN top5 curve: [99.9, 99.05, 98.93]
+
+2025-08-07 12:37:41,248 [trainer.py] => Average Accuracy (CNN): 94.89333333333333 
+
+2025-08-07 12:37:41,249 [trainer.py] => All params: 91001329
+2025-08-07 12:37:41,250 [trainer.py] => Trainable params: 0
+2025-08-07 12:37:41,250 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 30-40
+2025-08-07 12:56:38,919 [adapt_ac_com_sdc_EMA_auto.py] => Task 3, Epoch 80/80 => Loss 0.048, Train_accy 55.52, Test_accy 0.00
+2025-08-07 12:57:15,904 [adapt_ac_com_sdc_EMA_auto.py] => 开始 修正 prototype
+2025-08-07 13:00:16,832 [adapt_ac_com_sdc_EMA_auto.py] => best_loss: 0.030161407336592675
+2025-08-07 13:19:48,813 [trainer.py] => No NME accuracy.
+2025-08-07 13:19:48,813 [trainer.py] => CNN: {'total': 91.62, '00-09': 91.2, '10-19': 89.5, '20-29': 94.2, '30-39': 91.6, 'old': 91.63, 'new': 91.6}
+2025-08-07 13:19:48,813 [trainer.py] => CNN top1 curve: [97.6, 94.25, 92.83, 91.62]
+2025-08-07 13:19:48,813 [trainer.py] => CNN top5 curve: [99.9, 99.05, 98.93, 98.52]
+
+2025-08-07 13:19:48,813 [trainer.py] => Average Accuracy (CNN): 94.075 
+
+2025-08-07 13:19:48,814 [trainer.py] => All params: 91059009
+2025-08-07 13:19:48,815 [trainer.py] => Trainable params: 0
+2025-08-07 13:19:48,815 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 40-50
+2025-08-07 13:42:37,658 [adapt_ac_com_sdc_EMA_auto.py] => Task 4, Epoch 80/80 => Loss 0.032, Train_accy 65.88, Test_accy 0.00
+2025-08-07 13:43:15,736 [adapt_ac_com_sdc_EMA_auto.py] => 开始 修正 prototype
+2025-08-07 13:46:18,255 [adapt_ac_com_sdc_EMA_auto.py] => best_loss: 0.031904869079589844
+2025-08-07 14:06:05,595 [trainer.py] => No NME accuracy.
+2025-08-07 14:06:05,595 [trainer.py] => CNN: {'total': 90.36, '00-09': 90.3, '10-19': 88.0, '20-29': 92.8, '30-39': 89.2, '40-49': 91.5, 'old': 90.08, 'new': 91.5}
+2025-08-07 14:06:05,595 [trainer.py] => CNN top1 curve: [97.6, 94.25, 92.83, 91.62, 90.36]
+2025-08-07 14:06:05,595 [trainer.py] => CNN top5 curve: [99.9, 99.05, 98.93, 98.52, 98.18]
+
+2025-08-07 14:06:05,595 [trainer.py] => Average Accuracy (CNN): 93.33200000000001 
+
+2025-08-07 14:06:05,596 [trainer.py] => All params: 91116689
+2025-08-07 14:06:05,597 [trainer.py] => Trainable params: 0
+2025-08-07 14:06:05,597 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 50-60
+2025-08-07 14:33:20,976 [adapt_ac_com_sdc_EMA_auto.py] => Task 5, Epoch 80/80 => Loss 0.044, Train_accy 53.48, Test_accy 0.00
+2025-08-07 14:33:58,691 [adapt_ac_com_sdc_EMA_auto.py] => 开始 修正 prototype
+2025-08-07 14:36:58,311 [adapt_ac_com_sdc_EMA_auto.py] => best_loss: 0.033176667839288715
+2025-08-07 14:52:08,976 [trainer.py] => No NME accuracy.
+2025-08-07 14:52:08,977 [trainer.py] => CNN: {'total': 88.63, '00-09': 88.1, '10-19': 87.5, '20-29': 92.2, '30-39': 87.9, '40-49': 88.5, '50-59': 87.6, 'old': 88.84, 'new': 87.6}
+2025-08-07 14:52:08,977 [trainer.py] => CNN top1 curve: [97.6, 94.25, 92.83, 91.62, 90.36, 88.63]
+2025-08-07 14:52:08,977 [trainer.py] => CNN top5 curve: [99.9, 99.05, 98.93, 98.52, 98.18, 97.68]
+
+2025-08-07 14:52:08,977 [trainer.py] => Average Accuracy (CNN): 92.54833333333333 
+
+2025-08-07 14:52:08,978 [trainer.py] => All params: 91174369
+2025-08-07 14:52:08,979 [trainer.py] => Trainable params: 0
+2025-08-07 14:52:08,979 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 60-70
+2025-08-07 15:18:45,352 [adapt_ac_com_sdc_EMA_auto.py] => Task 6, Epoch 80/80 => Loss 0.037, Train_accy 60.08, Test_accy 0.00
+2025-08-07 15:19:23,285 [adapt_ac_com_sdc_EMA_auto.py] => 开始 修正 prototype
+2025-08-07 15:22:24,203 [adapt_ac_com_sdc_EMA_auto.py] => best_loss: 0.031757746249437335
+2025-08-07 15:37:46,425 [trainer.py] => No NME accuracy.
+2025-08-07 15:37:46,426 [trainer.py] => CNN: {'total': 88.11, '00-09': 86.6, '10-19': 86.8, '20-29': 91.2, '30-39': 87.8, '40-49': 87.6, '50-59': 85.8, '60-69': 91.0, 'old': 87.63, 'new': 91.0}
+2025-08-07 15:37:46,426 [trainer.py] => CNN top1 curve: [97.6, 94.25, 92.83, 91.62, 90.36, 88.63, 88.11]
+2025-08-07 15:37:46,426 [trainer.py] => CNN top5 curve: [99.9, 99.05, 98.93, 98.52, 98.18, 97.68, 97.41]
+
+2025-08-07 15:37:46,426 [trainer.py] => Average Accuracy (CNN): 91.91428571428571 
+
+2025-08-07 15:37:46,427 [trainer.py] => All params: 91232049
+2025-08-07 15:37:46,428 [trainer.py] => Trainable params: 0
+2025-08-07 15:37:46,428 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 70-80
+2025-08-07 16:07:17,113 [adapt_ac_com_sdc_EMA_auto.py] => Task 7, Epoch 80/80 => Loss 0.052, Train_accy 42.44, Test_accy 0.00
+2025-08-07 16:07:55,694 [adapt_ac_com_sdc_EMA_auto.py] => 开始 修正 prototype
+2025-08-07 16:10:56,176 [adapt_ac_com_sdc_EMA_auto.py] => best_loss: 0.032427255898714064
+2025-08-07 16:26:05,575 [trainer.py] => No NME accuracy.
+2025-08-07 16:26:05,575 [trainer.py] => CNN: {'total': 86.19, '00-09': 86.0, '10-19': 86.4, '20-29': 91.6, '30-39': 87.3, '40-49': 84.6, '50-59': 80.6, '60-69': 91.6, '70-79': 81.4, 'old': 86.87, 'new': 81.4}
+2025-08-07 16:26:05,575 [trainer.py] => CNN top1 curve: [97.6, 94.25, 92.83, 91.62, 90.36, 88.63, 88.11, 86.19]
+2025-08-07 16:26:05,575 [trainer.py] => CNN top5 curve: [99.9, 99.05, 98.93, 98.52, 98.18, 97.68, 97.41, 97.06]
+
+2025-08-07 16:26:05,575 [trainer.py] => Average Accuracy (CNN): 91.19874999999999 
+
+2025-08-07 16:26:05,576 [trainer.py] => All params: 91289729
+2025-08-07 16:26:05,577 [trainer.py] => Trainable params: 0
+2025-08-07 16:26:05,577 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 80-90
+2025-08-07 16:58:27,324 [adapt_ac_com_sdc_EMA_auto.py] => Task 8, Epoch 80/80 => Loss 0.055, Train_accy 44.52, Test_accy 0.00
+2025-08-07 16:59:05,001 [adapt_ac_com_sdc_EMA_auto.py] => 开始 修正 prototype
+2025-08-07 17:02:03,750 [adapt_ac_com_sdc_EMA_auto.py] => best_loss: 0.03183600863814354
+2025-08-07 17:17:37,650 [trainer.py] => No NME accuracy.
+2025-08-07 17:17:37,651 [trainer.py] => CNN: {'total': 85.43, '00-09': 85.8, '10-19': 84.9, '20-29': 90.2, '30-39': 86.4, '40-49': 82.7, '50-59': 79.9, '60-69': 89.8, '70-79': 82.6, '80-89': 86.6, 'old': 85.29, 'new': 86.6}
+2025-08-07 17:17:37,651 [trainer.py] => CNN top1 curve: [97.6, 94.25, 92.83, 91.62, 90.36, 88.63, 88.11, 86.19, 85.43]
+2025-08-07 17:17:37,651 [trainer.py] => CNN top5 curve: [99.9, 99.05, 98.93, 98.52, 98.18, 97.68, 97.41, 97.06, 96.7]
+
+2025-08-07 17:17:37,651 [trainer.py] => Average Accuracy (CNN): 90.55777777777777 
+
+2025-08-07 17:17:37,652 [trainer.py] => All params: 91347409
+2025-08-07 17:17:37,653 [trainer.py] => Trainable params: 0
+2025-08-07 17:17:37,653 [adapt_ac_com_sdc_EMA_auto.py] => Learning on 90-100
+2025-08-07 17:52:56,117 [adapt_ac_com_sdc_EMA_auto.py] => Task 9, Epoch 80/80 => Loss 0.051, Train_accy 50.82, Test_accy 0.00
+2025-08-07 17:53:33,907 [adapt_ac_com_sdc_EMA_auto.py] => 开始 修正 prototype
+2025-08-07 17:56:30,326 [adapt_ac_com_sdc_EMA_auto.py] => best_loss: 0.03225022825598717
+2025-08-07 18:11:42,384 [trainer.py] => No NME accuracy.
+2025-08-07 18:11:42,385 [trainer.py] => CNN: {'total': 84.67, '00-09': 84.6, '10-19': 84.1, '20-29': 88.9, '30-39': 85.8, '40-49': 81.8, '50-59': 79.2, '60-69': 89.3, '70-79': 80.7, '80-89': 85.9, '90-99': 86.4, 'old': 84.48, 'new': 86.4}
+2025-08-07 18:11:42,385 [trainer.py] => CNN top1 curve: [97.6, 94.25, 92.83, 91.62, 90.36, 88.63, 88.11, 86.19, 85.43, 84.67]
+2025-08-07 18:11:42,385 [trainer.py] => CNN top5 curve: [99.9, 99.05, 98.93, 98.52, 98.18, 97.68, 97.41, 97.06, 96.7, 96.52]
+
+2025-08-07 18:11:42,385 [trainer.py] => Average Accuracy (CNN): 89.969 
+
+2025-08-07 18:11:42,385 [trainer.py] => All History Accuracy (CNN): [[97.6], [95.0, 93.5], [92.2, 90.5, 95.8], [91.2, 89.5, 94.2, 91.6], [90.3, 88.0, 92.8, 89.2, 91.5], [88.1, 87.5, 92.2, 87.9, 88.5, 87.6], [86.6, 86.8, 91.2, 87.8, 87.6, 85.8, 91.0], [86.0, 86.4, 91.6, 87.3, 84.6, 80.6, 91.6, 81.4], [85.8, 84.9, 90.2, 86.4, 82.7, 79.9, 89.8, 82.6, 86.6], [84.6, 84.1, 88.9, 85.8, 81.8, 79.2, 89.3, 80.7, 85.9, 86.4]] 
+
